@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+# OASIS-1 scans are ~50GB and license-restricted — never commit them
+data/
+*.nii
+*.nii.gz
+*.img
+*.hdr
+
+# training artifacts
+lightning_logs/
+runs/
+checkpoints/
+*.ckpt
+*.pth
+
+.DS_Store

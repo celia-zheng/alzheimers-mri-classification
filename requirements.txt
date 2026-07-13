@@ -1,0 +1,26 @@
+# Derived from the imports across all notebooks. Versions are unpinned: the notebooks
+# were run on Colab against whatever it shipped in mid-2024, so exact versions were
+# never recorded. Pin these once you have a run you want to reproduce.
+
+torch
+torchvision
+torchinfo
+pytorch-lightning
+lightning
+torchmetrics
+
+# 3D volumes are loaded from NIfTI
+nibabel
+
+optuna              # learning-rate search
+scikit-learn        # balanced accuracy, ROC-AUC, confusion matrices, KFold
+numpy
+pandas
+
+matplotlib
+seaborn
+opencv-python
+Pillow
+
+jupyterlab
+tensorboard
